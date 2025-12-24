@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineCut Studio | Video Editing Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #333;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* Nav Bar Style */
+        nav {
+            background-color: #fff;
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #3498db;
+            text-transform: uppercase; /* নাম বড় হাতের করার জন্য */
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 400;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3498db;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 50px 20px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #fdfdfd;
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #eee;
+            margin-bottom: 60px;
+            margin-top: 20px;
+        }
+
+        /* লোগোর জন্য CSS সামান্য পরিবর্তন করা হয়েছে */
+        .profile-img {
+            width: 250px; /* লোগো একটু চওড়া তাই উইডথ বাড়ানো হলো */
+            height: auto; /* হাইট অটো রাখা হলো যাতে লোগো চ্যাপ্টা না হয় */
+            border-radius: 15px;
+            border: 4px solid #3498db;
+            transition: 0.3s;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.03);
+        }
+
+        .hero-text h1 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin: 10px 0;
+        }
+
+        section {
+            margin-bottom: 60px;
+            padding-top: 40px;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+        }
+
+        .details-list {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .details-list li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .details-list li::before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: #3498db;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #eee;
+        }
+
+        .skill-card h4 {
+            color: #3498db;
+            margin-bottom: 8px;
+        }
+
+        .contact-box {
+            background: #2c3e50;
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .contact-box a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 30px;
+            }
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .profile-img {
+                width: 80%; /* মোবাইলে লোগোটি যাতে বেশি বড় না দেখায় */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">CineCut Studio</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Services</a></li>
+            <li><a href="#skills">Expertise</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        
+        <header id="home">
+            <div class="hero-text">
+                <p style="color: #3498db; font-weight: 600;">Welcome to</p>
+                <h1>CineCut Studio</h1>
+                <p style="color: #666;">Professional Video Editing & Post-Production</p>
+            </div>
+            <img src="https://i.ibb.co.com/fVnLYNrq/Logo.jpg" alt="CineCut Studio Logo" class="profile-img">
+        </header>
+
+        <section id="about">
+            <h2>Our Services</h2>
+            <p>We provide professional video editing services with over <b>2 years of industry experience</b>. Our goal is to bring your vision to life through high-quality post-production.</p>
+            <ul class="details-list">
+                <li>YouTube Content Editing & Channel Management.</li>
+                <li>Commercial Ads & Social Media Reels/Promos.</li>
+                <li>Cinematic Short Film Editing & Color Grading.</li>
+                <li>Motion Graphics, Titles & Visual Effects.</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h4>Adobe Premiere Pro</h4>
+                    <p>Advanced timeline management, seamless transitions, and broadcast-quality output.</p>
+                </div>
+                <div class="skill-card">
+                    <h4>Adobe After Effects</h4>
+                    <p>Custom motion graphics, dynamic titles, and visual effects (VFX).</p>
+                </div>
+                <div class="skill-card">
+                    <h4>DaVinci Resolve</h4>
+                    <p>Professional color correction and cinematic grading for a premium look.</p>
+                </div>
+                <div class="skill-card">
+                    <h4>Sound Design</h4>
+                    <p>Audio cleaning, mixing, mastering, and background score synchronization.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-box">
+            <h3>Start Your Project With Us!</h3>
+            <p style="margin-bottom: 15px;">Ready to elevate your video content? Get in touch today.</p>
+            <a href="mailto:arifulislam232@gmail.com">arifulislam232@gmail.com</a>
+        </section>
+
+        <footer>
+            <p>© 2025 CineCut Studio | All Rights Reserved</p>
+        </footer>
+    </div>
+
+</body>
+</html>
